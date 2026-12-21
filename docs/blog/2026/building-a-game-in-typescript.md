@@ -773,7 +773,7 @@ Then update the script tag in `index.html` with `type="module"`:
 ```
 
 > [!NOTE]
-> If you serve the compiled `dist/` files directly with Live Server without a bundler like Vite, browsers require explicit `.js` file extensions in relative module imports (for example, `import { Player } from './player.js';` inside `src/main.ts`). Using a bundler handles extensionless imports automatically.
+> If you serve the compiled `dist/` files directly with Live Server (no bundler), browsers require explicit `.js` file extensions in relative module imports. Because `tsc` typically preserves import specifiers, make sure the emitted imports include `.js` (or use a bundler like Vite/Webpack, which resolves extensionless imports).
 
 ## Additional Features to Explore
 
