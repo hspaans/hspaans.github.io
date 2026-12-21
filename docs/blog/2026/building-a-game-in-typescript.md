@@ -1047,7 +1047,7 @@ function update() {
 
 Finally, call `boss.draw(ctx);` inside the `"PLAYING"` branch of `draw()`, and reset `boss.active = false`, `boss.health = 5`, and `boss.x = canvas.width + 100` in `resetGame()` so restarting after a game over gives the player a clean slate.
 
-## Conclusion
+## Conclusion about vibe coding a game in TypeScript
 
 Vibe coding with Google Gemini and GitHub Codespaces is an incredible way to learn and start building projects. Starting from nothing more than an idea, we set up a reproducible devcontainer, built a working HTML5 Canvas game loop in TypeScript, added enemies, scoring, power-ups, and game states, and refactored the prototype into modular files ready for features like parallax stars, shooting, and a boss fight.
 
